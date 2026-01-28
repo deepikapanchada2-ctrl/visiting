@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+.map-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.map-section h1 {
+  margin-bottom: 10px;
+}
+
+.map-section p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.map-container {
+  max-width: 900px;
+  margin: auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 450px;
+  border: 0;
+}
